@@ -9,5 +9,5 @@ Reines HTML/CSS/JS. Kein Build, kein Backend.
 
 Vorschau: Ordner öffnen und index.html doppelklicken (relative Pfade) – oder `python3 -m http.server 3000`.
 Echten Google-Bewertungslink: `CONFIG.reviewUrl` am Ende von index.html eintragen.
-Demo-Bewertungen: HTML-Kommentare "BEWERTUNG (DEMO-PLATZHALTER)" im Abschnitt #bewertungen.
-Impressum/Datenschutz: Platzhalter-Dialoge am Ende von index.html.
+Bewertungen: Demo-Bewertungen wurden entfernt. Der Button "Jetzt auf Google bewerten" im Abschnitt #bewertungen bleibt ohne Link, bis `CONFIG.reviewUrl` gesetzt ist.
+Impressum: Dialog am Ende von index.html (Pflichtangaben ergänzen, sobald vorhanden). Datenschutzerklärung: weiterhin Platzhalter-Dialog.
