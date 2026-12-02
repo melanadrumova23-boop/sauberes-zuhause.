@@ -347,7 +347,9 @@ E-Mail: olga11130707@gmail.com</p>
 <script>
 document.documentElement.classList.add('js');
 /* ===== KONFIGURATION ===== */
-const CONFIG={reviewUrl:""}; // Echten Google-Bewertungslink hier eintragen (https://…)
+const CONFIG = {
+  reviewUrl: "https://g.page/r/CZ1zfolC5Y2ZEBM/review"
+};
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),5000)}
 $('#reviewBtn').onclick=()=>{if(/^https:\/\//.test(CONFIG.reviewUrl))window.open(CONFIG.reviewUrl,'_blank','noopener');else toast('Der Google-Bewertungslink wird in Kürze ergänzt.')};
