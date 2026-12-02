@@ -1,6 +1,4 @@
-# Alle Suchmaschinen dürfen die Website crawlen.
 User-agent: *
 Allow: /
 
-# PLATZHALTER: Sobald die endgültige Domain feststeht, die nächste Zeile einkommentieren und IHRE-DOMAIN.de ersetzen.
-# Sitemap: https://www.IHRE-DOMAIN.de/sitemap.xml
+Sitemap: https://saubereszuhause24.de/sitemap.xml
